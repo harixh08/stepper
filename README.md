@@ -70,20 +70,8 @@ L1:      DEC DX
 DATA:    DB 09H, 05H, 06H, 0AH ; Array of data
 ```
 ## OUTPUT OF THE PROGRAM:
-
-
-
-
-
-<img width="507" height="298" alt="image" src="https://github.com/user-attachments/assets/4c3db4f3-8988-4319-8b87-594d85992fae" />
-
-
-
-
-
-
-
-<img width="543" height="388" alt="image" src="https://github.com/user-attachments/assets/e9a58375-3bca-4450-8281-969c6568872c" />
+![WhatsApp Image 2025-09-15 at 10 12 36_dffc07cf](https://github.com/user-attachments/assets/74d05bd5-d887-4a52-8c93-c3d8aedbefae)
 
 ## RESULT
+
 Thus, the assembly language program for rotating the stepper motor in both clockwise and anticlockwise directions was written and verified.
